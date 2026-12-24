@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACCENDO | Links</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #101b38, #29205a, #501d61);
+            color: #fff;
+        }
+
+        /* Logo */
+        .top-header {
+            padding: 22px 35px;
+        }
+
+        .logo {
+            width: 180px;
+            object-fit: contain;
+            border-radius: 15px;
+        }
+        .brand-name {
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        /* Main content */
+        .link-container {
+            max-width: 520px;
+            margin: 0px auto 40px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .profile-title {
+            font-size: 37px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .profile-subtitle {
+            color: #d4d4e8;
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+
+        /* Buttons */
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 13px;
+            width: 100%;
+            padding: 17px 20px;
+            margin-bottom: 17px;
+            border-radius: 15px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: .4px;
+            border: 1px solid rgba(255,255,255,.2);
+            transition: all .35s ease;
+            box-shadow: 0 7px 20px rgba(0,0,0,.25);
+        }
+
+        .link-btn i {
+            font-size: 21px;
+        }
+
+        .link-btn:hover {
+            transform: translateY(-5px) scale(1.025);
+            box-shadow: 0 14px 30px rgba(0,0,0,.4);
+            color: #fff;
+            filter: brightness(1.12);
+        }
+
+        /* Different button colours */
+        
+/* Google Business */
+.btn-one {
+    background: linear-gradient(135deg, #673ab7, #9c27b0);
+}
+
+/* Google Review */
+.btn-two {
+    background: linear-gradient(135deg, #f9a825, #ffca28);
+    color: #222;
+}
+
+.btn-two:hover {
+    color: #222;
+}
+
+/* Facebook */
+.btn-facebook {
+    background: linear-gradient(135deg, #0866ff, #1877f2);
+}
+
+/* Instagram */
+.btn-instagram {
+    background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+}
+
+/* YouTube */
+.btn-youtube {
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+}
+
+/* LinkedIn */
+.btn-linkedin {
+    background: linear-gradient(135deg, #0077b5, #00a0dc);
+}
+.btn-website {
+    background: linear-gradient(135deg, #2563eb 0%, #6366f1 50%, #9333ea 100%);
+    color: #ffffff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-website:hover {
+    background: linear-gradient(135deg, #1d4ed8 0%, #4f46e5 50%, #7e22ce 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(99, 102, 241, 0.4);
+}
+
+.btn-website i {
+    margin-right: 8px;
+}
+
+        /* Social media */
+        .social-section {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,.2);
+        }
+
+        .social-heading {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .social-icons a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.12);
+            color: #fff;
+            font-size: 21px;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .social-icons a:hover {
+            transform: translateY(-6px) rotate(8deg);
+            background: #fff;
+            color: #5c35a0;
+            box-shadow: 0 8px 20px rgba(255,255,255,.2);
+        }
+
+        /* Website link */
+        .website-link {
+            margin-top: 28px;
+        }
+
+        .website-link a {
+            color: #ffd166;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .website-link a:hover {
+            color: #fff;
+            letter-spacing: 1px;
+        }
+
+        .footer-text {
+            font-size: 12px;
+            color: #aaa9c7;
+            margin-top: 25px;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 576px) {
+            .top-header {
+                padding: 15px 18px;
+            }
+
+            .logo {
+                height: 111px;
+            }
+
+            .brand-name {
+                font-size: 19px;
+            }
+
+            .link-container {
+                margin-top: 15px;
+                padding: 15px 20px;
+            }
+
+            .profile-title {
+                font-size: 27px;
+            }
+
+            .link-btn {
+                padding: 16px 12px;
+                font-size: 15px;
+                border-radius: 12px;
+            }
+
+            .social-icons {
+                gap: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Logo at Upper Left -->
+    <header class="top-header">
+        <div class="d-flex align-items-center gap-3">
+            <img src="img/logo.png" alt="Company Logo" class="logo">
+        </div>
+    </header>
+
+    <!-- Main Linktree -->
+    <main class="container">
+
+        <div class="link-container">
+
+            <h1 class="profile-title">Welcome To Accendo!</h1>
+            <p class="profile-subtitle">
+                Explore our links and stay connected with us.
+            </p>
+            
+             <!-- 4. Instagram -->
+        <a href="https://www.instagram.com/accendo_in/"
+           target="_blank" rel="noopener noreferrer"
+           class="link-btn btn-instagram">
+            <i class="fa-brands fa-instagram"></i>
+            Follow Us on Instagram
+        </a>
+        
+        
+           <!-- 3. Facebook -->
+        <a href="https://www.facebook.com/Accendoshoes/"
+           target="_blank" rel="noopener noreferrer"
+           class="link-btn btn-facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+            Connect on Facebook
+        </a>
+        
+        
+           <!-- 5. YouTube -->
+        <a href="https://www.youtube.com/@Accendo-footwear"
+           target="_blank" rel="noopener noreferrer"
+           class="link-btn btn-youtube">
+            <i class="fa-brands fa-youtube"></i>
+            Subscribe on YouTube
+        </a>
+        
+        
+        
+            
+        <!-- 4. Business Details -->
+        <a href="https://share.google/7kSbRtullRS00Ahg9"
+           target="_blank" rel="noopener noreferrer"
+           class="link-btn btn-one">
+            <i class="fa-solid fa-building"></i>
+            Discover Our Business
+        </a>
+        
+        <!-- 5. Google Review -->
+        <a href="https://g.page/r/CWuHAfeec9iXEBM/review"
+           target="_blank" rel="noopener noreferrer"
+           class="link-btn btn-two">
+            <i class="fa-solid fa-star"></i>
+            Rate Us on Google
+        </a>
+        
+     
+       
+        
+     
+        
+        <!-- 6. LinkedIn -->
+        <a href="https://www.linkedin.com/in/accendo-india-pvt-ltd-29371644b/"
+           target="_blank" rel="noopener noreferrer"
+           class="link-btn btn-linkedin">
+            <i class="fa-brands fa-linkedin-in"></i>
+            Connect on LinkedIn
+        </a>
+        
+        
+          <!-- 6. LinkedIn -->
+        <a href="https://www.accendoworld.com/"
+   target="_blank" rel="noopener noreferrer"
+   class="link-btn btn-website">
+    <i class="fa-solid fa-globe"></i>
+    Visit Website
+</a>
+
+
+            <!-- Social Media Section -->
+            <div class="social-section">
+
+                <h3 class="social-heading">Follow Us On Social Media</h3>
+
+                <div class="social-icons">
+
+                    <a href="https://www.facebook.com/Accendoshoes/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/accendo_in/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/@Accendo-footwear"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/accendo-india-pvt-ltd-29371644b/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+                <!-- Website -->
+                <!--<div class="website-link">-->
+                <!--    <a href="https://www.accendoworld.com/"-->
+                <!--       target="_blank" rel="noopener noreferrer">-->
+                <!--        <i class="fa-solid fa-globe"></i>-->
+                <!--        www.accendoworld.com-->
+                <!--    </a>-->
+                <!--</div>-->
+
+                <p class="footer-text">
+                    © 2026 Accendo India Private Limited. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

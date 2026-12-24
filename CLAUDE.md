@@ -322,3 +322,9 @@ npm run lint         # Linter
 - **Reel upload architecture + bug fix:** first version POSTed the video through the `createReel` Server Action and crashed on Vercel ("Application error: a client-side exception has occurred") because the platform caps Server Action bodies at ~4.5 MB. Reworked so `ReelsAdminClient` uploads the video (and optional poster) **directly from the browser** to the `reels` bucket via the authed browser client, then calls `createReel` with only text metadata + storage paths; whole flow is wrapped in try/catch with rollback + a live status label.
 - **Size limit correction:** client guard, bucket `file_size_limit`, and all docs aligned to the true 50 MB project storage ceiling (was mistakenly 100 MB). ~30s length is a recommendation, not an enforced limit.
 - **Commits:** `92d0412` (features), `4186493` (upload crash fix), `e646c9d` (50 MB correction). All deployed to production.
+
+---
+
+## Links page (links.accendoworld.com, added 2026-12-24)
+
+Static Linktree-style page from the ACCENDO team: `public/links/index.html` + `public/links/img/logo.png`. `next.config.js` rewrites `/` and `/img/*` to it when the host is `links.accendoworld.com`. To change a link, edit the HTML and push. DNS: CNAME `links` in Cloudflare (DNS only) → Vercel.
